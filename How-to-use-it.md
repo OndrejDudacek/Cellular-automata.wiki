@@ -1,2 +1,2 @@
 # Game of Life
-# Elementary cellular automaton
+# Elementary cellular automata
