@@ -15,7 +15,7 @@ One "tick" when changes are applied is called **generation**. A new generation i
 
 **A state of a cell** can be 1 or 0 or you can have more states like immune, infected, cured, and carrier. 
 
-**A rule** can be something like this if the dead cell has 2 o more live neighbours, it becomes alive. 
+**A rule** can be something like this if the dead cell has 2 or more live neighbours, it becomes alive. 
 
 When we are looking at rules we must know what **neighborhood** is used. In 2D grids, there are two main neighborhoods. **Moore's neighborhood** has nine cells in total with the main cell in the middle. The second one is called **von Neumann's neighborhood**, there are six cells (the main is in the middle again). This neighborhood consists of one cell above the main one, one down from the main cell, and one left and right. There is also an extended von Neumann's neighborhood it has the same cells as the original, but there is added one cell in each direction.
 
